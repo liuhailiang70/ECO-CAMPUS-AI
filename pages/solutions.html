@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCampus AI - Smart Campus Energy Monitoring</title>
+
+  <meta name="description"
+        content="EcoCampus AI provides AI-powered energy monitoring for universities. 
+                 Reduce energy costs, cut CO₂ emissions, and improve campus safety with real-time analytics.">
+
+  <!-- Bootstrap CSS (5.3.8) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+      <div class="container">
+        <!-- Brand: logo + ECOCAMPUS AI text -->
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
+          <img src="../images/logo.png" alt="EcoCampus AI logo" class="logo-icon me-2">
+          <span class="brand-text fw-bold">
+            <span class="brand-eco">ECO</span>
+            <span class="brand-campus">CAMPUS</span>
+            <span class="brand-ai">AI</span>
+          </span>
+        </a>
+        <!-- Mobile menu toggle button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Main navigation links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./solutions.html">Solutions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./dashboard.html">Live Dashboard</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./calculator.html">ROI Calculator</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Spacer to prevent content being hidden behind fixed-top navbar -->
+  <div class="navbar-spacer"></div>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+    <!-- ========== HERO: Solutions overview (centered cards) ========== -->
+    <section class="solutions-hero border-bottom">
+      <div class="container py-4 py-lg-5">
+        <div class="text-center mb-4 mb-lg-5">
+          <h1 class="fw-bold mb-2">
+            Choose the AI solution that fits your campus
+          </h1>
+          <p class="text-muted mb-0">
+            Start with HVAC optimisation, smart lighting, or dormitory safety &mdash;
+            or combine them for a full-campus deployment.
+          </p>
+        </div>
+
+        <!-- Four entry cards: HVAC / Lighting / Dorms / Labs -->
+        <div class="row g-3 g-md-4 justify-content-center">
+          <div class="col-md-3">
+            <a href="#hvac" class="text-decoration-none text-reset">
+              <div class="card h-100 border-0 shadow-sm solutions-pill">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2">
+                    <span class="badge rounded-pill bg-success-subtle text-success small">
+                      HVAC
+                    </span>
+                  </div>
+                  <h5 class="fw-bold mb-2">HVAC Optimisation</h5>
+                  <p class="text-muted mb-0 small">
+                    Occupancy- and weather-aware climate control that cuts energy
+                    without compromising comfort.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-3">
+            <a href="#lighting" class="text-decoration-none text-reset">
+              <div class="card h-100 border-0 shadow-sm solutions-pill">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2">
+                    <span class="badge rounded-pill bg-success-subtle text-success small">
+                      Lighting
+                    </span>
+                  </div>
+                  <h5 class="fw-bold mb-2">Smart Lighting</h5>
+                  <p class="text-muted mb-0 small">
+                    Daylight harvesting and occupancy-based dimming for classrooms,
+                    corridors, and study spaces.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-3">
+            <a href="#dorms" class="text-decoration-none text-reset">
+              <div class="card h-100 border-0 shadow-sm solutions-pill">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2">
+                    <span class="badge rounded-pill bg-success-subtle text-success small">
+                      Safety
+                    </span>
+                  </div>
+                  <h5 class="fw-bold mb-2">Dormitory Safety</h5>
+                  <p class="text-muted mb-0 small">
+                    Non-intrusive detection of high-risk appliances and abnormal
+                    night-time loads in student housing.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Fourth card: Labs & Facilities -->
+          <div class="col-md-3">
+            <a href="#labs" class="text-decoration-none text-reset">
+              <div class="card h-100 border-0 shadow-sm solutions-pill">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2">
+                    <span class="badge rounded-pill bg-success-subtle text-success small">
+                      Monitoring
+                    </span>
+                  </div>
+                  <h5 class="fw-bold mb-2">Labs &amp; Facilities</h5>
+                  <p class="text-muted mb-0 small">
+                    Monitor mission-critical labs, cold rooms, and data centres with
+                    predictive maintenance and microgrid optimisation.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="./dashboard.html" class="btn btn-outline-success btn-sm">
+            View example dashboard
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Section A: HVAC Optimisation (left text, right image) ========== -->
+    <section id="hvac" class="py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Copy block -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <h2 class="fw-bold mb-3 text-success">Comfort-First HVAC Optimisation</h2>
+            <p class="text-muted">
+              In most campuses, HVAC is the largest energy cost. EcoCampus AI learns from occupancy
+              patterns, indoor and outdoor conditions, timetables, and weather forecasts to deliver
+              truly smart climate control that keeps students comfortable without wasting energy.
+            </p>
+            <ul class="text-muted">
+              <li>
+                <strong>Occupancy-aware setpoints</strong> &ndash; adjust temperature and airflow per zone
+                based on real and predicted occupancy instead of fixed schedules.
+              </li>
+              <li>
+                <strong>Weather-aware pre-cooling</strong> &ndash; pre-cool or pre-heat buildings
+                smoothly before classes, reducing peak demand and equipment stress.
+              </li>
+              <li>
+                <strong>Comfort &amp; energy co-optimisation</strong> &ndash; building-specific comfort
+                bands balance student experience and energy savings.
+              </li>
+              <li>
+                <strong>Fault &amp; waste detection</strong> &ndash; abnormal load patterns reveal
+                failing equipment or “AC on with no one there”.
+              </li>
+            </ul>
+            <p class="text-muted small mb-0">
+              Typical results: <strong>10&ndash;25%</strong> reduction in HVAC energy in monitored
+              buildings within the first year.
+            </p>
+          </div>
+
+          <!-- Image block -->
+          <div class="col-lg-6">
+            <div class="card border-0 shadow-sm">
+              <img
+                src="../images/HVAC.png"
+                class="card-img-top"
+                alt="HVAC optimisation dashboard showing temperature and occupancy"
+              >
+              <div class="card-body">
+                <p class="small text-muted mb-0">
+                  Example view: hourly HVAC loads, comfort bands, and occupancy-aware setpoints
+                  for a library building.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Section B: Smart Lighting (right text, left image) ========== -->
+    <section id="lighting" class="py-5">
+      <div class="container">
+        <div class="row align-items-center flex-lg-row-reverse">
+          <!-- Copy block -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <h2 class="fw-bold mb-3 text-success">Smart Lighting with Daylight &amp; Occupancy Intelligence</h2>
+            <p class="text-muted">
+              Lighting should feel effortless: bright when needed, dimmed when daylight is enough,
+              and off when spaces are empty. EcoCampus AI combines daylight measurements,
+              occupancy sensing, and long-term usage patterns to deliver just-enough lighting
+              across classrooms, corridors, and study areas.
+            </p>
+            <ul class="text-muted">
+              <li>
+                <strong>Daylight harvesting</strong> &ndash; automatically dim luminaires near windows
+                and gently brighten darker zones while keeping visual comfort.
+              </li>
+              <li>
+                <strong>Occupancy-based auto-dimming</strong> &ndash; slowly dim and switch off lights
+                in empty spaces, and bring them back when people return.
+              </li>
+              <li>
+                <strong>Pattern-aware schedules</strong> &ndash; adapt lighting strategies for exam
+                weeks, term time, and vacations based on real behaviour.
+              </li>
+              <li>
+                <strong>Lighting waste analytics</strong> &ndash; heatmaps and reports highlight
+                corridors and floors that stay lit all night.
+              </li>
+            </ul>
+            <p class="text-muted small mb-0">
+              Typical results: <strong>15&ndash;30%</strong> reduction in lighting energy and
+              significantly fewer “lights left on” complaints.
+            </p>
+          </div>
+
+          <!-- Image block -->
+          <div class="col-lg-6">
+            <div class="card border-0 shadow-sm">
+              <img
+                src="../images/Lighting.png"
+                class="card-img-top"
+                alt="Smart lighting dashboard with daylight and occupancy overlays"
+              >
+              <div class="card-body">
+                <p class="small text-muted mb-0">
+                  Example view: classroom daylight levels, occupancy, and automatic dimming
+                  schedule.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Section C: Dormitory Safety (left text, right image) ========== -->
+    <section id="dorms" class="py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Copy block -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <h2 class="fw-bold mb-3 text-success">Dormitory Safety &amp; High-Risk Load Detection</h2>
+            <p class="text-muted">
+              Dormitories are one of the riskiest environments for electrical safety: many personal
+              devices, hidden high-power appliances, and circuits close to their limits.
+              EcoCampus AI uses non-intrusive load monitoring and appliance fingerprinting to
+              detect dangerous loads and abnormal behaviour without entering student rooms.
+            </p>
+            <ul class="text-muted">
+              <li>
+                <strong>Non-intrusive load monitoring (NILM)</strong> &ndash; decompose floor-level
+                electrical signals into appliance-level loads from a small number of sensors.
+              </li>
+              <li>
+                <strong>Illegal appliance fingerprinting</strong> &ndash; identify banned high-power
+                devices such as heaters or hot plates from their electrical signatures.
+              </li>
+              <li>
+                <strong>Abnormal behaviour &amp; overload detection</strong> &ndash; flag rooms or floors
+                with persistent high loads or unusual night-time usage as high-risk.
+              </li>
+              <li>
+                <strong>Privacy-aware insights</strong> &ndash; provide risk scores per circuit or floor
+                without analysing personal content or entering rooms.
+              </li>
+            </ul>
+            <p class="text-muted small mb-0">
+              Typical results: earlier detection of unsafe conditions and more targeted safety
+              awareness campaigns.
+            </p>
+          </div>
+
+          <!-- Image block -->
+          <div class="col-lg-6">
+            <div class="card border-0 shadow-sm">
+              <img
+                src="../images/Dormitory.png"
+                class="card-img-top"
+                alt="Dormitory safety dashboard with alerts and high-risk rooms"
+              >
+              <div class="card-body">
+                <p class="small text-muted mb-0">
+                  Example view: dormitory anomaly scores, high-risk circuits, and flagged appliance
+                  signatures.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Section D: Labs & Specialist Facilities (right text, left image) ========== -->
+    <section id="labs" class="py-5">
+      <div class="container">
+        <div class="row align-items-center flex-lg-row-reverse">
+          <!-- Copy block -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <h2 class="fw-bold mb-3 text-success">Labs &amp; Specialist Facilities</h2>
+            <p class="text-muted">
+              Research labs, cold rooms, and data centres run mission-critical equipment with
+              tight environmental and uptime requirements. EcoCampus AI helps you monitor these
+              spaces continuously, predict failures earlier, and coordinate on-site generation
+              and storage to keep operations stable.
+            </p>
+            <ul class="text-muted">
+              <li>
+                <strong>Predictive maintenance</strong> &mdash; track load signatures of fume
+                cupboards, compressors, pumps, and freezers to spot inefficiency and wear long
+                before breakdowns.
+              </li>
+              <li>
+                <strong>Out-of-hours operation alerts</strong> &mdash; detect equipment that is
+                running unnecessarily at night or weekends, and notify facility teams.
+              </li>
+              <li>
+                <strong>Campus energy &amp; microgrid optimisation</strong> &mdash; combine lab
+                loads with on-site solar and batteries to reduce peak demand and grid dependence.
+              </li>
+              <li>
+                <strong>Scenario planning</strong> &mdash; simulate the impact of new buildings,
+                retrofits, or additional generation before investing.
+              </li>
+            </ul>
+            <p class="text-muted small mb-0">
+              Typical results: fewer unplanned outages in critical facilities, and better use of
+              on-site generation during high-tariff periods.
+            </p>
+          </div>
+
+          <!-- Image block -->
+          <div class="col-lg-6">
+            <div class="card border-0 shadow-sm">
+              <img
+                src="../images/Facilities.png"
+                class="card-img-top"
+                alt="Labs and specialist facilities dashboard with critical equipment monitoring"
+              >
+              <div class="card-body">
+                <p class="small text-muted mb-0">
+                  Example view: lab equipment loads, cold-room status, and on-site generation
+                  contribution to campus demand.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== How It Works: three-step process ========== -->
+    <section class="how-it-works-section py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">How EcoCampus AI Works</h2>
+          <p class="text-muted mb-0">
+            A simple, three-step journey from raw data to actionable insights.
+          </p>
+        </div>
+
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm bg-success text-white">
+              <div class="card-body">
+                <h5 class="fw-bold mb-2">1 · Connect</h5>
+                <p class="mb-0">
+                  Connect existing meters, BMS, IoT sensors, or submeters via secure gateways and
+                  APIs. No need to rip and replace your current infrastructure.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm bg-success text-white">
+              <div class="card-body">
+                <h5 class="fw-bold mb-2">2 · Learn</h5>
+                <p class="mb-0">
+                  AI models learn typical patterns for each building and asset, adjusting for
+                  schedules, weather, and seasons to build accurate baselines.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm bg-success text-white">
+              <div class="card-body">
+                <h5 class="fw-bold mb-2">3 · Act</h5>
+                <p class="mb-0">
+                  Dashboards, alerts, reports, and automation help energy, facility, and safety
+                  teams focus on the most impactful opportunities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ (accordion) ========== -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Frequently Asked Questions</h2>
+          <p class="text-muted mb-0">
+            Still wondering if EcoCampus AI is a good fit for your university?
+          </p>
+        </div>
+
+        <div class="accordion" id="solutionsFaq">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqOneHeading">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                Does EcoCampus AI work with our existing meters and BMS?
+              </button>
+            </h2>
+            <div id="faqOne" class="accordion-collapse collapse show"
+                 aria-labelledby="faqOneHeading" data-bs-parent="#solutionsFaq">
+              <div class="accordion-body">
+                Yes. We integrate with most common meter and building management systems via secure
+                APIs, gateways, or data exports. During onboarding we work with your IT and facility
+                teams to define the best data connection approach for each building.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqTwoHeading">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                How long does a typical deployment take?
+              </button>
+            </h2>
+            <div id="faqTwo" class="accordion-collapse collapse"
+                 aria-labelledby="faqTwoHeading" data-bs-parent="#solutionsFaq">
+              <div class="accordion-body">
+                A pilot in one or two buildings can go live in a few weeks once data connections
+                are in place. Campus-wide roll-outs depend on metering and IT readiness but are
+                typically completed over the course of a semester.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqThreeHeading">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#faqThree" aria-expanded="false"
+                      aria-controls="faqThree">
+                How do you handle data privacy and security?
+              </button>
+            </h2>
+            <div id="faqThree" class="accordion-collapse collapse"
+                 aria-labelledby="faqThreeHeading" data-bs-parent="#solutionsFaq">
+              <div class="accordion-body">
+                We collect only the data required for energy and safety monitoring, and store it
+                using industry-standard encryption. Role-based access control ensures only
+                authorised staff can view detailed information. Student personal content is not
+                required for our analytics.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqFourHeading">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#faqFour" aria-expanded="false"
+                      aria-controls="faqFour">
+                What impact can we expect in the first year?
+              </button>
+            </h2>
+            <div id="faqFour" class="accordion-collapse collapse"
+                 aria-labelledby="faqFourHeading" data-bs-parent="#solutionsFaq">
+              <div class="accordion-body">
+                While every campus is different, most universities see 15&ndash;30% reductions in
+                electricity and gas usage in monitored buildings, alongside improved safety and
+                better reporting for sustainability goals.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA: link to Calculator / Contact ========== -->
+    <section class="py-5 bg-success text-white">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-3">See these solutions on your own campus</h2>
+        <p class="mb-4">
+          Estimate your potential savings with our ROI Calculator, or talk to our team about a
+          pilot in one or two buildings.
+        </p>
+        <div class="d-flex flex-wrap gap-2 justify-content-center">
+          <a href="./calculator.html" class="btn btn-outline-light btn-lg">
+            Estimate ROI
+          </a>
+          <a href="./about.html" class="btn btn-light btn-lg text-success">
+            Talk to our team
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small">
+        &copy; 2025 EcoCampus AI. All rights reserved.
+      </p>
+      <p class="mb-0 small">
+        Contact:
+        <a href="mailto:contact@ecocampus.ai" class="text-decoration-none text-white">
+          contact@ecocampus.ai
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (5.3.8) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          crossorigin="anonymous"></script>
+</body>
+</html>

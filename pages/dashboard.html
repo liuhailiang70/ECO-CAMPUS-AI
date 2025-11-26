@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCampus AI - Live Energy Dashboard</title>
+
+  <meta name="description"
+        content="Live campus energy dashboard for EcoCampus AI. Monitor real-time loads, AI baseline savings, and safety alerts.">
+
+  <!-- Bootstrap CSS (5.3.8) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- Font Awesome for small icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Global site styles -->
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+      <div class="container">
+        <!-- Brand: logo + ECOCAMPUS AI text -->
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
+          <img src="../images/logo.png" alt="EcoCampus AI logo" class="logo-icon me-2">
+          <span class="brand-text fw-bold">
+            <span class="brand-eco">ECO</span>
+            <span class="brand-campus">CAMPUS</span>
+            <span class="brand-ai">AI</span>
+          </span>
+        </a>
+
+        <!-- Mobile navbar toggle button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Main navigation links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./solutions.html">Solutions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="dashboard.html">Live Dashboard</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./calculator.html">ROI Calculator</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Spacer to prevent content being hidden behind fixed-top navbar -->
+  <div class="navbar-spacer"></div>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+    <!-- ========== Hero / Intro ========== -->
+    <section class="py-4 bg-light border-bottom">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-8">
+            <p class="text-uppercase small text-muted mb-1">Live dashboard</p>
+            <h1 class="fw-bold mb-2">Campus Energy &amp; Safety Overview</h1>
+            <p class="text-muted mb-0">
+              Monitor real-time loads, compare against AI baselines, and track safety events
+              across your campus buildings.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end text-start mt-3 mt-lg-0">
+            <span class="badge rounded-pill bg-success-subtle text-success">
+              <i class="fas fa-circle-notch fa-spin me-1"></i>
+              Live data &mdash; demo mode
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Controls + KPIs + Charts + Alerts ========== -->
+    <section class="py-4 live-dashboard-section">
+      <div class="container">
+        <!-- Top control bar -->
+        <div class="dashboard-controls d-flex flex-wrap gap-3 align-items-center justify-content-between mb-4">
+          <div class="d-flex flex-wrap gap-2 align-items-center">
+            <label for="building-select" class="small text-muted mb-0 me-1">Building:</label>
+            <select id="building-select" class="form-select form-select-sm w-auto">
+              <option value="campus">Campus total</option>
+              <option value="library">Library</option>
+              <option value="engineering">Engineering Building</option>
+              <option value="dorm">Dormitory A</option>
+              <option value="labs">Science Labs</option>
+            </select>
+          </div>
+
+          <div class="btn-group btn-group-sm" role="group" aria-label="Time range">
+            <button type="button" class="btn btn-outline-success active" data-range="hour">
+              Last hour
+            </button>
+            <button type="button" class="btn btn-outline-success" data-range="day">
+              Today
+            </button>
+            <button type="button" class="btn btn-outline-success" data-range="week">
+              This week
+            </button>
+          </div>
+        </div>
+
+        <!-- KPI cards -->
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-lg-3">
+            <div class="card kpi-card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <p class="kpi-label mb-1">
+                  <i class="fas fa-bolt me-1 text-success"></i>
+                  Current load
+                </p>
+                <p class="kpi-value mb-1" id="kpi-load">0 kW</p>
+                <p class="kpi-subtext text-muted small mb-0" id="kpi-load-change">
+                  vs. last hour: &mdash;
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="card kpi-card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <p class="kpi-label mb-1">
+                  <i class="fas fa-solar-panel me-1 text-success"></i>
+                  Today&apos;s consumption
+                </p>
+                <p class="kpi-value mb-1" id="kpi-consumption">0 kWh</p>
+                <p class="kpi-subtext text-muted small mb-0">
+                  Estimated from live data
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="card kpi-card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <p class="kpi-label mb-1">
+                  <i class="fas fa-leaf me-1 text-success"></i>
+                  Real-time savings
+                </p>
+                <p class="kpi-value mb-1" id="kpi-savings">$0.00 /h</p>
+                <p class="kpi-subtext text-muted small mb-0" id="kpi-savings-percent">
+                  0% below AI baseline
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="card kpi-card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <p class="kpi-label mb-1">
+                  <i class="fas fa-bell me-1 text-success"></i>
+                  Active alerts
+                </p>
+                <p class="kpi-value mb-1" id="kpi-alerts">0</p>
+                <p class="kpi-subtext text-muted small mb-0" id="kpi-alerts-detail">
+                  No current issues
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Charts row -->
+        <div class="row g-4 mb-4">
+          <!-- Left: line chart -->
+          <div class="col-lg-8">
+            <div class="card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="card-title mb-0">Real-time vs AI baseline</h5>
+                  <span class="badge bg-success-subtle text-success small">
+                    <i class="fas fa-brain me-1"></i>AI optimisation
+                  </span>
+                </div>
+                <p class="text-muted small mb-3">
+                  Actual load compared to the AI-estimated baseline for this building.
+                </p>
+                <div class="dashboard-chart">
+                  <canvas id="loadChart"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: breakdown donut -->
+          <div class="col-lg-4">
+            <div class="card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">Energy breakdown</h5>
+                <p class="text-muted small mb-3">
+                  Estimated load distribution by end use.
+                </p>
+                <div class="dashboard-chart">
+                  <canvas id="breakdownChart"></canvas>
+                </div>
+                <ul class="list-unstyled small text-muted mb-0 mt-3">
+                  <li><span class="legend-dot legend-hvac me-1"></span>HVAC</li>
+                  <li><span class="legend-dot legend-lighting me-1"></span>Lighting</li>
+                  <li><span class="legend-dot legend-plugs me-1"></span>Plug loads</li>
+                  <li><span class="legend-dot legend-ev me-1"></span>EV charging</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alerts table -->
+        <div class="card border-0 shadow-sm">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="card-title mb-0">Live alerts &amp; events</h5>
+              <span class="text-muted small">
+                Last updated: <span id="alerts-updated">–</span>
+              </span>
+            </div>
+            <p class="text-muted small">
+              Events detected by EcoCampus AI in the last few hours.
+            </p>
+
+            <div class="table-responsive">
+              <table class="table align-middle table-sm mb-0">
+                <thead class="table-light">
+                  <tr>
+                    <th scope="col">Time</th>
+                    <th scope="col">Location</th>
+                    <th scope="col">Type</th>
+                    <th scope="col">Details</th>
+                    <th scope="col" class="text-end">Status</th>
+                  </tr>
+                </thead>
+                <tbody id="alerts-body">
+                  <!-- Filled by dashboard.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small">
+        &copy; 2025 EcoCampus AI. All rights reserved.
+      </p>
+      <p class="mb-0 small">
+        Contact:
+        <a href="mailto:contact@ecocampus.ai" class="text-decoration-none text-white">
+          contact@ecocampus.ai
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (5.3.8) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          crossorigin="anonymous"></script>
+
+  <!-- Chart.js for visualisations -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Live dashboard logic -->
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

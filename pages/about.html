@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCampus AI - Smart Campus Energy Monitoring</title>
+
+  <meta name="description"
+        content="EcoCampus AI provides AI-powered energy monitoring for universities. 
+                 Reduce energy costs, cut CO₂ emissions, and improve campus safety with real-time analytics.">
+
+  <!-- Bootstrap CSS (5.3.8) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+      <div class="container">
+        <!-- Brand: logo + ECOCAMPUS AI text -->
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
+          <img src="../images/logo.png" alt="EcoCampus AI logo" class="logo-icon me-2">
+          <span class="brand-text fw-bold">
+            <span class="brand-eco">ECO</span>
+            <span class="brand-campus">CAMPUS</span>
+            <span class="brand-ai">AI</span>
+          </span>
+        </a>
+
+        <!-- Mobile menu toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Main navigation links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./solutions.html">Solutions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dashboard.html">Live Dashboard</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./calculator.html">ROI Calculator</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Spacer to prevent content being hidden behind fixed-top navbar -->
+  <div class="navbar-spacer"></div>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+    <!-- ========== Hero: project & team intro ========== -->
+    <section class="py-5 border-bottom">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <p class="text-uppercase small text-muted mb-1">About the project</p>
+            <h1 class="fw-bold mb-3">Meet the EcoCampus AI team</h1>
+            <p class="text-muted mb-3">
+              EcoCampus AI is a concept project created by a small student team for a web
+              development assignment. Our goal is to explore how AI-powered monitoring can help
+              universities reduce energy use, cut CO₂ emissions, and improve campus safety.
+            </p>
+            <p class="text-muted mb-0">
+              On this page we introduce who we are, how we worked, and what we learned while
+              designing and building this prototype.
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <div class="card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <h6 class="text-muted text-uppercase small mb-2">Project snapshot</h6>
+                <ul class="small text-muted mb-0">
+                  <li>Coursework: Web Design / Front-end Development</li>
+                  <li>Team size: 2 students</li>
+                  <li>Deliverables: multi-page website + live dashboard prototype</li>
+                  <li>Focus: campus energy, AI monitoring, and safety</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Team members ========== -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Our team</h2>
+          <p class="text-muted mb-0">
+            Two students, combining product thinking and front-end development.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Member 1: Leon -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="team-avatar rounded-circle bg-success text-white d-flex align-items-center justify-content-center me-3">
+                    A
+                  </div>
+                  <div>
+                    <h5 class="mb-0">Leon Liu</h5>
+                    <p class="text-muted small mb-0">Product &amp; UX Design</p>
+                  </div>
+                </div>
+                <p class="text-muted small">
+                  Focused on research, content, and overall UX design for the core EcoCampus AI
+                  pages.
+                </p>
+                <ul class="text-muted small mb-0">
+                  <li>Researched campus energy and AI monitoring scenarios</li>
+                  <li>Co-authored the content plan and data visualisation</li>
+                  <li>Designed layout for Home, Solutions, Dashboard, and About pages</li>
+                  <li>Helped define information architecture and navigation structure</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 2: Richard -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="team-avatar rounded-circle bg-success text-white d-flex align-items-center justify-content-center me-3">
+                    B
+                  </div>
+                  <div>
+                    <h5 class="mb-0">Richard Liu</h5>
+                    <p class="text-muted small mb-0">Front-end &amp; Data Visualisation</p>
+                  </div>
+                </div>
+                <p class="text-muted small">
+                  Responsible for front-end implementation, interactions, and data visualisation
+                  across the site.
+                </p>
+                <ul class="text-muted small mb-0">
+                  <li>Co-authored the content plan and page copy</li>
+                  <li>Designed layout for Home, ROI Calculator, and Contact pages</li>
+                  <li>Built responsive pages with HTML, CSS, and Bootstrap 5</li>
+                  <li>Implemented the Live Dashboard and ROI charts with Chart.js</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Our process / timeline ========== -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">How we worked</h2>
+          <p class="text-muted mb-0">
+            From initial idea to a working prototype in four steps.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <div class="badge bg-success-subtle text-success rounded-pill small mb-2">
+                  Step 1
+                </div>
+                <h6 class="fw-bold mb-2">Research &amp; planning</h6>
+                <p class="text-muted small mb-0">
+                  Collected examples of campus energy dashboards, studied AI use cases (HVAC,
+                  lighting, dorm safety), and created a 6-page content plan for the website.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <div class="badge bg-success-subtle text-success rounded-pill small mb-2">
+                  Step 2
+                </div>
+                <h6 class="fw-bold mb-2">UX &amp; visual design</h6>
+                <p class="text-muted small mb-0">
+                  Designed the information architecture (Home → Solutions → Dashboard), sketched
+                  wireframes, and defined the EcoCampus AI visual style (logo, colours, typography).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <div class="badge bg-success-subtle text-success rounded-pill small mb-2">
+                  Step 3
+                </div>
+                <h6 class="fw-bold mb-2">Implementation</h6>
+                <p class="text-muted small mb-0">
+                  Built the multi-page site with HTML/CSS/Bootstrap, created the Live Dashboard
+                  using Chart.js, and added JavaScript interactions for filters and alerts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <div class="badge bg-success-subtle text-success rounded-pill small mb-2">
+                  Step 4
+                </div>
+                <h6 class="fw-bold mb-2">Testing &amp; reflection</h6>
+                <p class="text-muted small mb-0">
+                  Tested the site on different screen sizes, refined copy and spacing, and wrote a
+                  reflection on what worked well and what we would improve next time.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== What we learned / reflection ========== -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">What we learned</h2>
+          <p class="text-muted mb-0">
+            Key takeaways from designing and building this project.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h6 class="fw-bold mb-2">Front-end &amp; visualisation</h6>
+                <p class="text-muted small mb-2">
+                  We learned how to structure a multi-page site with reusable components such as
+                  the navbar and footer, and how to use Bootstrap’s grid system for responsive
+                  layouts.
+                </p>
+                <p class="text-muted small mb-2">
+                  Implementing the Live Dashboard helped us understand how to pass data into
+                  Chart.js, update charts dynamically, and connect UI controls (filters, buttons)
+                  to underlying JavaScript state.
+                </p>
+                <p class="text-muted small mb-0">
+                  We also practised writing clean, readable HTML and CSS that separates structure,
+                  style, and behaviour.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h6 class="fw-bold mb-2">Product thinking &amp; HCI</h6>
+                <p class="text-muted small mb-2">
+                  Framing EcoCampus AI as a real product forced us to think about who would use
+                  each page: decision-makers on the homepage, facility managers on the dashboard,
+                  and students and staff interested in sustainability.
+                </p>
+                <p class="text-muted small mb-2">
+                  We tried to simplify complex topics like AI-based HVAC optimisation and dorm
+                  safety into clear scenarios, diagrams, and copy that non-technical users can
+                  understand.
+                </p>
+                <p class="text-muted small mb-0">
+                  Finally, we reflected on the balance between safety monitoring and privacy, and
+                  how to communicate AI decisions transparently to campus stakeholders.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Bottom CTA ========== -->
+    <section class="py-5">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-3">Explore the prototype</h2>
+        <p class="text-muted mb-4">
+          Curious how our ideas look in practice? Take a look at the live dashboard or share your
+          feedback with us.
+        </p>
+        <div class="d-flex flex-wrap gap-2 justify-content-center">
+          <a href="./dashboard.html" class="btn btn-success btn-lg">
+            View Live Dashboard
+          </a>
+          <a href="./contact.html" class="btn btn-outline-success btn-lg">
+            Contact us
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small">
+        &copy; 2025 EcoCampus AI. All rights reserved.
+      </p>
+      <p class="mb-0 small">
+        Contact:
+        <a href="mailto:contact@ecocampus.ai" class="text-decoration-none text-white">
+          contact@ecocampus.ai
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (5.3.8) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          crossorigin="anonymous"></script>
+</body>
+</html>

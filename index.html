@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCampus AI - Smart Campus Energy Monitoring</title>
+
+  <meta name="description"
+        content="EcoCampus AI provides AI-powered energy monitoring for universities. 
+                 Reduce energy costs, cut CO₂ emissions, and improve campus safety with real-time analytics.">
+
+  <!-- Bootstrap CSS (5.3.8) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+      <div class="container">
+        <!-- Brand: logo + ECOCAMPUS AI text -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="./images/logo.png" alt="EcoCampus AI logo" class="logo-icon me-2">
+          <span class="brand-text fw-bold">
+            <span class="brand-eco">ECO</span>
+            <span class="brand-campus">CAMPUS</span>
+            <span class="brand-ai">AI</span>
+          </span>
+        </a>
+        <!-- Mobile menu toggle button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Main navigation links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/solutions.html">Solutions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/dashboard.html">Live Dashboard</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/calculator.html">ROI Calculator</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Spacer to prevent content being hidden behind fixed-top navbar -->
+  <div class="navbar-spacer"></div>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+    <!-- ========== HERO: left copy + right carousel ========== -->
+    <section class="hero-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left column: headline and description -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <h1 class="display-5 fw-bold mb-3">
+              AI-Powered Energy Monitoring for <span class="text-success">Smart Campuses</span>
+            </h1>
+            <p class="lead text-muted mb-4">
+              Reduce energy costs by up to 30%, cut CO₂ emissions, and protect students and staff
+              with real-time AI analytics tailored for universities.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="./pages/dashboard.html" class="btn btn-success btn-lg">
+                View Live Dashboard
+              </a>
+              <a href="./pages/calculator.html" class="btn btn-outline-success btn-lg">
+                Calculate Your Savings
+              </a>
+            </div>
+            <p class="mt-3 text-muted small">
+              Trusted by forward-thinking campuses to turn raw energy data into actionable insights.
+            </p>
+          </div>
+
+          <!-- Right column: carousel preview -->
+          <div class="col-lg-6">
+            <div class="hero-mockup">
+
+                <div id="heroCarousel"
+                     class="carousel slide"
+                     data-bs-ride="carousel"
+                     data-bs-interval="3500">
+
+                  <div class="carousel-inner rounded">
+                    <div class="carousel-item active">
+                      <img src="./images/pic_1.jpg"
+                           class="d-block w-100"
+                           alt="Overall campus energy dashboard">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="./images/pic_2.jpg"
+                           class="d-block w-100"
+                           alt="Building-level energy insights">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="./images/pic_3.png"
+                           class="d-block w-100"
+                           alt="Real-time alerts and anomalies">
+                    </div>
+                  </div>
+
+                  <!-- Carousel indicators -->
+                  <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                  </div>
+
+                  <!-- Carousel controls (optional) -->
+                  <button class="carousel-control-prev" type="button"
+                          data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                  </button>
+                  <button class="carousel-control-next" type="button"
+                          data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Three key value cards ========== -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Why EcoCampus AI?</h2>
+          <p class="text-muted mb-0">
+            Designed for the unique energy, safety, and sustainability needs of universities.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Cut Energy Costs</h5>
+                <p class="card-text text-muted">
+                  Detect waste in HVAC, lighting, and plug loads in real time. Our customers
+                  typically save 15–30% on annual electricity bills.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Hit Sustainability Goals</h5>
+                <p class="card-text text-muted">
+                  Track CO₂ emissions, identify high-impact retrofits, and generate reports
+                  for green campus certifications in one place.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Enhance Campus Safety</h5>
+                <p class="card-text text-muted">
+                  Proactively detect abnormal loads from dorms and labs, and send alerts before
+                  equipment failures or safety incidents occur.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Key stats band ========== -->
+    <section class="py-4 stats-band">
+      <div class="container">
+        <div class="row text-center g-3">
+          <div class="col-6 col-md-3">
+            <h3 class="fw-bold mb-0 text-success">30%</h3>
+            <p class="text-muted mb-0 small">Avg. energy savings</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <h3 class="fw-bold mb-0 text-success">15+</h3>
+            <p class="text-muted mb-0 small">Partner campuses</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <h3 class="fw-bold mb-0 text-success">2,000+</h3>
+            <p class="text-muted mb-0 small">Connected devices</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <h3 class="fw-bold mb-0 text-success">1.2k</h3>
+            <p class="text-muted mb-0 small">Tons CO₂ avoided</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Typical campus scenarios cards ========== -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Built for Every Corner of Campus</h2>
+          <p class="text-muted mb-0">
+            From libraries to dorms and research labs, EcoCampus AI adapts to your infrastructure.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Smart Library</h5>
+                <p class="card-text text-muted">
+                  Match lighting and HVAC usage to occupancy patterns, keeping students comfortable
+                  while cutting waste during off-peak hours.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Dormitory Safety</h5>
+                <p class="card-text text-muted">
+                  Identify risky appliances and unusual nighttime loads in dorms with AI-based
+                  anomaly detection.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Labs & Facilities</h5>
+                <p class="card-text text-muted">
+                  Monitor high-value lab equipment, prevent failures, and schedule maintenance
+                  based on real usage instead of guesswork.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Bottom CTA ========== -->
+    <section class="py-5 bg-success text-white">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-3">Ready to make your campus smarter and greener?</h2>
+        <p class="mb-4">
+          Talk to our team and see how EcoCampus AI can fit your existing meters, BMS,
+          and sustainability roadmap.
+        </p>
+        <a href="./pages/contact.html" class="btn btn-outline-light btn-lg">
+          Book a Demo
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small">
+        &copy; 2025 EcoCampus AI. All rights reserved.
+      </p>
+      <p class="mb-0 small">
+        Contact:
+        <a href="mailto:contact@ecocampus.ai" class="text-decoration-none text-white">
+          contact@ecocampus.ai
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (5.3.8) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          crossorigin="anonymous"></script>
+</body>
+</html>

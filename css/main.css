@@ -1,0 +1,296 @@
+/* Global CSS Variables (:root) */
+:root {
+    /* Define brand colors here for easy global updates */
+    --eco-green: #28a745;  /* Bootstrap Success Green */
+    --eco-navy:  #2c3e50;  /* Dark Navy/Grey for Campus text */
+}
+
+/*  Navbar Layout */
+.navbar {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+/*  Logo Image Styles (.logo-icon) */
+.logo-icon {
+    height: 50px;        /* Default height for desktop */
+    width: auto;         /* Auto width to maintain aspect ratio */
+    object-fit: contain; /* Ensure the image is fully visible */
+    /* Spacing is handled by 'me-2' in HTML, no margin needed here */
+}
+
+/* Brand Text Typography (.brand-text) */
+.brand-text {
+    letter-spacing: 0.06em; /* Slightly increase spacing for a cleaner look */
+    font-size: 1.1rem;      /* Base font size */
+    line-height: 1;         /* Prevent text from expanding vertical height */
+}
+
+/* Color Assignments */
+.brand-eco,
+.brand-ai {
+    color: var(--eco-green); /* Use the green variable defined above */
+}
+
+.brand-campus {
+    color: var(--eco-navy);  /* Use the navy variable defined above */
+}
+
+/* Mobile Responsiveness */
+/* Apply styles when screen width is less than 576px (Mobile Portrait) */
+@media (max-width: 576px) {
+    .logo-icon {
+        height: 32px; /* Shrink logo on mobile to save space */
+    }
+
+    .brand-text {
+        font-size: 1rem; 
+    }
+}
+/* Spacer below fixed-top navbar on every page */
+.navbar-spacer {
+    height: 72px; 
+}
+
+/* Hero carousel image size */
+.hero-mockup .carousel-item img {
+  width: 100%;          
+  height: 350px;       
+  object-fit: cover;    
+}
+
+/* FAQ accordion: use Bootstrap success green instead of light blue */
+
+/* When a panel is OPEN */
+.accordion-button:not(.collapsed) {
+  color: #fff;                     /* question text becomes white */
+  background-color: var(--bs-success);  /* Bootstrap green (#198754) */
+  box-shadow: none;                /* remove inner bottom shadow */
+}
+
+/* Focus state (outline when you click or tab)  */
+.accordion-button:focus {
+  border-color: var(--bs-success);              /* green border */
+  box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, .25); /* soft green glow */
+}
+
+/* Avatar circle for team members on About page */
+.team-avatar {
+  width: 56px;
+  height: 56px;
+  font-size: 1.4rem;
+  flex-shrink: 0; /* keep circle from squashing in narrow layouts */
+}
+
+/* Live Dashboard styles */
+
+.live-dashboard-section {
+  background-color: #ffffff;
+}
+
+/* Top control bar spacing */
+.dashboard-controls {
+  font-size: 0.9rem;
+}
+
+/* KPI cards */
+.kpi-card .kpi-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #6c757d;
+}
+
+.kpi-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+.kpi-subtext {
+  font-size: 0.8rem;
+}
+
+/* Charts containers */
+.dashboard-chart {
+  position: relative;
+  width: 100%;
+  height: 260px;
+}
+
+/* Small colour dots for breakdown legend */
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  vertical-align: middle;
+}
+
+.legend-hvac {
+  background-color: rgba(25, 135, 84, 0.9);
+}
+
+.legend-lighting {
+  background-color: rgba(25, 135, 84, 0.6);
+}
+
+.legend-plugs {
+  background-color: rgba(25, 135, 84, 0.3);
+}
+
+.legend-ev {
+  background-color: rgba(25, 135, 84, 0.15);
+}
+
+/* === Calculator main container === */
+.calculator-container {
+    padding: 4rem 0;
+}
+
+/* Left: input form card */
+.calculator-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    height: 100%;
+}
+
+/* Right: result card (using Bootstrap success green) */
+.result-card {
+    /* Use Bootstrap success color and a softer variant */
+    background: linear-gradient(
+        135deg,
+        var(--bs-success) 0%,
+        rgba(var(--bs-success-rgb), 0.85) 100%
+    );
+    color: #ffffff;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    height: 100%;
+}
+
+/* === Form elements === */
+.form-label {
+    font-weight: 600;
+    color: #333333;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+    padding: 12px 15px;
+}
+
+.form-control:focus {
+    border-color: var(--bs-success);
+    box-shadow: 0 0 0 0.25rem rgba(var(--bs-success-rgb), 0.25);
+}
+
+/* === Button styles === */
+.calculate-btn {
+    background: var(--bs-success);
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Use Bootstrap's darker success-like hover */
+.calculate-btn:hover {
+    background: #146c43; /* same语气 as .btn-success:hover in BS5 */
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(var(--bs-success-rgb), 0.3);
+}
+
+/* === Result numbers === */
+.result-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 1rem 0;
+    position: relative;
+}
+
+.text-white-80 {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 0;
+}
+
+/* === Icons === */
+.info-icon {
+    color: var(--bs-success);
+    margin-right: 10px;
+}
+
+/* Contact page styles*/
+
+/* Main container spacing */
+.contact-container {
+  padding: 4rem 0;
+}
+
+/* Card wrapper for form and info blocks */
+.contact-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  height: auto;
+}
+
+/* Form labels scoped to contact section */
+.contact-container .form-label {
+  font-weight: 600;
+  color: #333333;
+}
+
+/* Input fields scoped to contact section */
+.contact-container .form-control {
+  border-radius: 8px;
+  border: 1px solid #dddddd;
+  padding: 12px 15px;
+}
+
+/* Submit button styling */
+.submit-btn {
+  background: var(--eco-green, #28a745);
+  color: #ffffff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+}
+
+/* Contact info rows (icon + text) */
+.contact-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Circular icon background */
+.contact-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #e9f5ec;
+  color: var(--eco-green, #28a745);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
